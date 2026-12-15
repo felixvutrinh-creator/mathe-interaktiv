@@ -1,12 +1,11 @@
-# Mathe interaktiv – Analysis 1 & Lineare Algebra
+# Mathe anschaulich – Analysis 1 & Lineare Algebra
 
-Eine Lernseite mit 25 Themen zur Vorbereitung auf den Zwischentest. Jedes Thema hat:
+Eine Seite, die die abstrakten Themen aus Analysis 1 und Linearer Algebra **anschaulich** macht – zum Anschauen statt zum Abarbeiten, als Begleitung neben den Übungsaufgaben. Jedes der 25 Themen hat:
 
-- **Theorie** – Definitionen, Sätze, Rezepte und typische Fallen (mit KaTeX gesetzt)
-- **Interaktive Visualisierungen** – Schieberegler, ziehbare Punkte, Animationen
-- **Rechner mit Rechenweg** – z.B. Gauß-Algorithmus mit exakten Brüchen, Polynomdivision, Partialbruchzerlegung
-- **Klausur-Check** – typische Aufgaben mit ausklappbarer Lösung
-- Fortschritt („Kann ich“) und ein Lernplan bis zum Testdatum (gespeichert im Browser)
+- **Die Idee** – worum es eigentlich geht, in Alltagssprache mit Bildern im Kopf (Domino, Bergwanderung, Tacho, Zahnräder …)
+- **3D-Modelle zum Drehen** (three.js) – z.B. Euler-Formel als Schraube, Betragsgebirge |p(z)| mit Null- und Polstellen, LGS als Ebenen mit Gauß Schritt für Schritt, 3×3-Matrix verformt den Einheitswürfel, Unterräume im ℝ³
+- **Animationen und Spielwiesen** – Hineinzoomen bis zur Geraden, Mittelwertsatz als Autofahrt, Dominoeffekt, Matrixprodukt als Hintereinanderausführen, ε-Schlauch, Taylorpolynome und mehr
+- **Formales zum Nachschlagen** – Definitionen und Sätze, standardmäßig eingeklappt
 
 ## Themen
 
@@ -30,12 +29,14 @@ Reines HTML/CSS/JavaScript ohne Build-Schritt. Lokal:
 python3 -m http.server 8000
 ```
 
-und dann http://localhost:8000 öffnen. (KaTeX wird von jsDelivr geladen, dafür braucht es Internet.)
+und dann http://localhost:8000 öffnen. (KaTeX und three.js werden von jsDelivr geladen, dafür braucht es Internet.)
 
 ## Aufbau
 
 - `index.html` – Gerüst
 - `css/style.css` – Layout, helles und dunkles Farbschema
-- `js/core.js` – Plot-Klasse (Canvas), Bruchrechnung mit BigInt, Gauß-Algorithmus mit Protokoll, Polynom-Hilfen
-- `js/topics/*.js` – die Themen, je mit `theory`, `widgets` und `exercises`
+- `js/core.js` – Plot-Klasse (Canvas), Bruchrechnung mit BigInt, Gauß-Algorithmus, Polynom-Hilfen
+- `js/three3d.js` – kleine 3D-Helfer auf Basis von three.js (Szene, Pfeile, Ebenen, Beschriftungen)
+- `js/topics/*.js` – die Themen mit `theory` und `widgets`; `visual.js` enthält die 3D-Modelle und Animationen
+- `js/intuition.js` – die anschaulichen Erklärtexte („Die Idee“)
 - `js/app.js` – Navigation, Startseite, Fortschritt

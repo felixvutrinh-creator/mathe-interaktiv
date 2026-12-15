@@ -99,16 +99,6 @@ ist der kleinste UVR, der alle $v_i$ enthält.</p>
       },
     },
   ],
-  exercises: [
-    { q: R`Zeigen Sie: $U=\{(x,y,z)\in\mathbb R^3: x-y+2z=0\}$ ist ein UVR des $\mathbb R^3$.`,
-      a: R`(1) $0-0+0=0$ ⇒ $0\in U$. (2) Für $u,w\in U$: $(u_1+w_1)-(u_2+w_2)+2(u_3+w_3)=(u_1-u_2+2u_3)+(w_1-w_2+2w_3)=0+0$. (3) $\lambda u_1-\lambda u_2+2\lambda u_3=\lambda\cdot0=0$.` },
-    { q: R`Ist $(1,2,3)\in\operatorname{span}\big((1,0,1),(0,1,1)\big)$?`,
-      a: R`Ansatz $\lambda(1,0,1)+\mu(0,1,1)=(1,2,3)$: $\lambda=1$, $\mu=2$, dritte Komponente $\lambda+\mu=3$ ✓. Ja.` },
-    { q: R`Zeigen Sie: Die Vereinigung zweier UVR ist i.A. kein UVR.`,
-      a: R`$U=\operatorname{span}(e_1)$, $W=\operatorname{span}(e_2)$ in $\mathbb R^2$: $e_1,e_2\in U\cup W$, aber $e_1+e_2=(1,1)\notin U\cup W$.` },
-    { q: R`Ist $\{f:\mathbb R\to\mathbb R\mid f \text{ ist gerade}\}$ ein UVR des Funktionenraums?`,
-      a: R`Ja: Nullfunktion ist gerade; $(f+g)(-x)=f(-x)+g(-x)=f(x)+g(x)$; $(\lambda f)(-x)=\lambda f(x)$.` },
-  ],
 });
 
 /* =========================== 11 Basis und Dimension =========================== */
@@ -228,12 +218,6 @@ Sonst linear abhängig – dann ist (mind.) ein $v_i$ Linearkombination der ande
       },
     },
   ],
-  exercises: [
-    { q: R`Sind $(1,1,0),(0,1,1),(1,0,1)$ linear unabhängig?`, a: R`Gauß auf $\begin{pmatrix}1&0&1\\1&1&0\\0&1&1\end{pmatrix}$: $Z_2-Z_1$: $(0,1,-1)$, $Z_3-Z_2$: $(0,0,2)$. Rang 3 ⇒ linear unabhängig, also Basis des $\mathbb R^3$.` },
-    { q: R`Bestimmen Sie eine Basis und die Dimension von $U=\{(x,y,z,w)\in\mathbb R^4: x+y=0,\ z-2w=0\}$.`, a: R`Freie Variablen $y,w$: $x=-y$, $z=2w$. $(x,y,z,w)=y(-1,1,0,0)+w(0,0,2,1)$. Basis $\{(-1,1,0,0),(0,0,2,1)\}$, $\dim U=2$.` },
-    { q: R`Sind $1,\ 1+x,\ (1+x)^2$ eine Basis von $P_2$?`, a: R`Es sind 3 Vektoren in einem 3-dimensionalen Raum; linear unabhängig, da die Grade $0,1,2$ verschieden sind (Koeffizientenvergleich von oben nach unten liefert nacheinander $\lambda_3=\lambda_2=\lambda_1=0$). Also ja.` },
-    { q: R`$U,W\subseteq\mathbb R^5$ mit $\dim U=3$, $\dim W=4$. Was lässt sich über $\dim(U\cap W)$ sagen?`, a: R`$\dim(U\cap W)=\dim U+\dim W-\dim(U+W)\ge 3+4-5=2$, und $\le\dim U=3$. Also $2\le\dim(U\cap W)\le3$.` },
-  ],
 });
 
 /* =========================== 12 Matrizen =========================== */
@@ -329,13 +313,6 @@ $2\times2$: $\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\dfrac1{ad-bc}\begin{pmat
         el.addEventListener('input', go); el.addEventListener('change', go); go();
       },
     },
-  ],
-  exercises: [
-    { q: R`Berechnen Sie $AB$ und $BA$ für $A=\begin{pmatrix}1&2\\0&1\end{pmatrix}$, $B=\begin{pmatrix}0&1\\1&0\end{pmatrix}$.`, a: R`$AB=\begin{pmatrix}2&1\\1&0\end{pmatrix}$, $BA=\begin{pmatrix}0&1\\1&2\end{pmatrix}$. Verschieden!` },
-    { q: R`Finden Sie $A,B\ne0$ mit $AB=0$.`, a: R`$A=B=\begin{pmatrix}0&1\\0&0\end{pmatrix}$: $A^2=0$ (nilpotent).` },
-    { q: R`Zeigen Sie: Sind $A,B$ invertierbar, so ist $(AB)^{-1}=B^{-1}A^{-1}$.`, a: R`$(AB)(B^{-1}A^{-1})=A(BB^{-1})A^{-1}=AEA^{-1}=E$ und ebenso $(B^{-1}A^{-1})(AB)=E$.` },
-    { q: R`Invertieren Sie $A=\begin{pmatrix}2&1\\5&3\end{pmatrix}$.`, a: R`$\det A=6-5=1$, also $A^{-1}=\begin{pmatrix}3&-1\\-5&2\end{pmatrix}$.` },
-    { q: R`Sei $A^2=A$ und $A$ invertierbar. Zeigen Sie $A=E$.`, a: R`Multipliziere $A^2=A$ von links mit $A^{-1}$: $A=E$.` },
   ],
 });
 
@@ -450,14 +427,6 @@ topic({
       },
     },
   ],
-  exercises: [
-    { q: R`Lösen Sie $\;x+y+z=6,\ x-y+2z=5,\ 2x+y-z=1$.`, a: R`Gauß liefert $x=1$, $y=2$, $z=3$ (Probe!). Im Rechner oben unter „eindeutig“ Schritt für Schritt.` },
-    { q: R`Für welche $a\in\mathbb R$ ist $\;x+ay=1,\ ax+y=1\;$ eindeutig, mehrdeutig, nicht lösbar?`,
-      a: R`$Z_2-aZ_1$: $(1-a^2)y=1-a$. <br>• $a\ne\pm1$: eindeutig, $y=\frac{1-a}{1-a^2}=\frac1{1+a}$, $x=\frac1{1+a}$.<br>• $a=1$: $0=0$ ⇒ unendlich viele ($x+y=1$).<br>• $a=-1$: $0=2$ ⇒ keine Lösung. (Mit dem Schieberegler oben nachprüfbar.)` },
-    { q: R`Bestimmen Sie die Lösungsmenge von $\;x_1+2x_2-x_3=3,\ 2x_1+4x_2-2x_3=6,\ x_1+x_3=1$.`,
-      a: R`Zeile 2 ist das Doppelte von Zeile 1. Aus $x_1+x_3=1$ und $x_1+2x_2-x_3=3$: mit $x_3=\lambda$: $x_1=1-\lambda$, $x_2=1+\lambda$. $L=\{(1,1,0)+\lambda(-1,1,1)\}$.` },
-    { q: R`Kann ein LGS mit 3 Gleichungen und 5 Unbekannten genau eine Lösung haben?`, a: R`Nein: $\operatorname{Rang}A\le3<5$, also gibt es entweder keine oder mindestens $5-3=2$ freie Parameter.` },
-  ],
 });
 
 /* =========================== 14 Weitere Anwendungen des Gauß-Algorithmus =========================== */
@@ -522,13 +491,6 @@ topic({
         el.addEventListener('input', go); go();
       },
     },
-  ],
-  exercises: [
-    { q: R`Bestimmen Sie Kern und Bild von $A=\begin{pmatrix}1&2&1\\2&4&0\\3&6&1\end{pmatrix}$.`,
-      a: R`Gauß: $\begin{pmatrix}1&2&1\\0&0&-2\\0&0&-2\end{pmatrix}\rightsquigarrow\begin{pmatrix}1&2&0\\0&0&1\\0&0&0\end{pmatrix}$. Pivots in Spalte 1 und 3, $x_2=\lambda$ frei: $\ker A=\operatorname{span}\{(-2,1,0)^T\}$. $\operatorname{Bild}A=\operatorname{span}\{(1,2,3)^T,(1,0,1)^T\}$, Rang 2.` },
-    { q: R`Invertieren Sie $A=\begin{pmatrix}1&0&1\\0&1&1\\1&1&0\end{pmatrix}$.`, a: R`$A^{-1}=\frac12\begin{pmatrix}1&-1&1\\-1&1&1\\1&1&-1\end{pmatrix}$. (Im Rechner prüfen!)` },
-    { q: R`Für welche $t$ ist $\begin{pmatrix}1&1&1\\1&t&1\\1&1&t\end{pmatrix}$ invertierbar?`, a: R`$Z_2-Z_1$, $Z_3-Z_1$: $\begin{pmatrix}1&1&1\\0&t-1&0\\0&0&t-1\end{pmatrix}$, $\det=(t-1)^2$. Invertierbar genau für $t\ne1$.` },
-    { q: R`Bestimmen Sie eine Basis von $\operatorname{span}\{(1,2,3),(2,4,6),(1,0,1),(0,2,2)\}$.`, a: R`Als Zeilen, Gauß: $(2,4,6)=2(1,2,3)$ fällt weg, $(0,2,2)=(1,2,3)-(1,0,1)$ fällt weg. Basis z.B. $\{(1,2,3),(1,0,1)\}$, Dimension 2.` },
   ],
 });
 
@@ -616,12 +578,6 @@ Folgerung: Bei $\dim V=\dim W<\infty$ gilt: injektiv ⇔ surjektiv ⇔ bijektiv.
         el.innerHTML = quizHtml(items.map(i => ({ ...i, yes: 'linear', no: 'nicht linear' }))); renderMath(el); quizInit(el, items);
       },
     },
-  ],
-  exercises: [
-    { q: R`$f:\mathbb R^2\to\mathbb R^2$ sei linear mit $f(1,0)=(2,1)$, $f(0,1)=(-1,3)$. Bestimmen Sie $f(3,-2)$ und die Matrix.`, a: R`$A=\begin{pmatrix}2&-1\\1&3\end{pmatrix}$, $f(3,-2)=3(2,1)-2(-1,3)=(8,-3)$.` },
-    { q: R`$f:\mathbb R^3\to\mathbb R^2$, $f(x,y,z)=(x+y,\ y+z)$. Bestimmen Sie Kern, Bild und prüfen Sie die Dimensionsformel.`, a: R`$\ker f$: $x=-y$, $z=-y$ ⇒ $\operatorname{span}\{(1,-1,1)\}$, Dimension 1. Bild: Rang 2 ⇒ $\mathbb R^2$. $1+2=3=\dim\mathbb R^3$ ✓. $f$ surjektiv, nicht injektiv.` },
-    { q: R`Kann es eine injektive lineare Abbildung $\mathbb R^3\to\mathbb R^2$ geben?`, a: R`Nein: $\dim\ker f=3-\dim\operatorname{Bild}f\ge3-2=1$.` },
-    { q: R`Bestimmen Sie die Matrix der Spiegelung an der Geraden $y=x$ und der Drehung um $90°$.`, a: R`Spiegelung: $e_1\mapsto e_2$, $e_2\mapsto e_1$: $\begin{pmatrix}0&1\\1&0\end{pmatrix}$. Drehung: $e_1\mapsto e_2$, $e_2\mapsto-e_1$: $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$.` },
   ],
 });
 
@@ -712,11 +668,5 @@ Allgemein: $M_{C'}^{B'}(f)=(T_C^{C'})^{-1}\,M_C^B(f)\,T_B^{B'}$; und $M_D^B(g\ci
         onChange(el, go); go();
       },
     },
-  ],
-  exercises: [
-    { q: R`Bestimmen Sie die Darstellungsmatrix von $D:P_3\to P_2$, $p\mapsto p'$ bzgl. der Monombasen.`, a: R`$D(1)=0$, $D(x)=1$, $D(x^2)=2x$, $D(x^3)=3x^2$: $\;M=\begin{pmatrix}0&1&0&0\\0&0&2&0\\0&0&0&3\end{pmatrix}$ (3×4!).` },
-    { q: R`Bestimmen Sie die Koordinaten von $v=(3,1)$ bzgl. $B=\big((1,1),(1,-1)\big)$.`, a: R`$\lambda(1,1)+\mu(1,-1)=(3,1)$ ⇒ $\lambda+\mu=3$, $\lambda-\mu=1$ ⇒ $\lambda=2$, $\mu=1$. $[v]_B=(2,1)^T$.` },
-    { q: R`$f(x)=Ax$ mit $A=\begin{pmatrix}1&2\\2&1\end{pmatrix}$, $B=\big((1,1),(-1,1)\big)$. Berechnen Sie $M_B^B(f)$.`, a: R`$f(b_1)=(3,3)=3b_1$, $f(b_2)=(1,-1)=-b_2$. Also $M_B^B(f)=\begin{pmatrix}3&0\\0&-1\end{pmatrix}$ – direkt aus der Definition, ohne $T^{-1}$!` },
-    { q: R`Sei $f:\mathbb R^2\to\mathbb R^3$ mit $M_C^B(f)=\begin{pmatrix}1&0\\2&1\\0&3\end{pmatrix}$. Was ist $[f(2b_1-b_2)]_C$?`, a: R`$M\begin{pmatrix}2\\-1\end{pmatrix}=\begin{pmatrix}2\\3\\-3\end{pmatrix}$, d.h. $f(2b_1-b_2)=2c_1+3c_2-3c_3$.` },
   ],
 });

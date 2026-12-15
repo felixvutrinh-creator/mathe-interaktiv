@@ -115,13 +115,6 @@ existiert. Geometrisch: Steigung der Sekanten → Steigung der Tangente $t(x)=f(
       },
     },
   ],
-  exercises: [
-    { q: R`Zeigen Sie mit der Definition: $f(x)=x^2$ hat $f'(x_0)=2x_0$.`, a: R`$\frac{(x_0+h)^2-x_0^2}{h}=\frac{2x_0h+h^2}{h}=2x_0+h\to2x_0$.` },
-    { q: R`Ist $f(x)=x|x|$ in 0 differenzierbar?`, a: R`$\frac{f(h)-f(0)}{h}=\frac{h|h|}{h}=|h|\to0$. Ja, $f'(0)=0$.` },
-    { q: R`Für welche $a,b$ ist $f(x)=\begin{cases}x^2 & x\le1\\ ax+b & x>1\end{cases}$ differenzierbar?`, a: R`Stetigkeit in 1: $1=a+b$. Gleiche einseitige Ableitungen: $2=a$. Also $a=2$, $b=-1$ (die Tangente an $x^2$ in 1).` },
-    { q: R`Berechnen Sie $(\arcsin)'(y)$ mit der Umkehrregel.`, a: R`$(\arcsin)'(y)=\frac1{\sin'(\arcsin y)}=\frac{1}{\cos(\arcsin y)}=\frac1{\sqrt{1-\sin^2(\arcsin y)}}=\frac{1}{\sqrt{1-y^2}}$ für $|y|<1$ (dort ist $\cos>0$).` },
-    { q: R`Ist $f(x)=\sqrt[3]{x}$ in 0 differenzierbar?`, a: R`$\frac{h^{1/3}}{h}=h^{-2/3}\to\infty$. Nein – senkrechte Tangente.` },
-  ],
 });
 
 /* =========================== 22 Erste Anwendungen =========================== */
@@ -191,12 +184,6 @@ Konvergiert bei gutem Startwert sehr schnell (quadratisch: Anzahl korrekter Stel
         el.addEventListener('input', draw); draw();
       },
     },
-  ],
-  exercises: [
-    { q: R`Bestimmen Sie globales Maximum und Minimum von $f(x)=x^3-3x$ auf $[-2,3]$.`, a: R`$f'(x)=3x^2-3=0\Rightarrow x=\pm1$. Werte: $f(-2)=-2$, $f(-1)=2$, $f(1)=-2$, $f(3)=18$. Max $18$ bei $x=3$ (Rand!), Min $-2$ bei $x=-2$ und $x=1$.` },
-    { q: R`Führen Sie zwei Newton-Schritte für $f(x)=x^2-2$ mit $x_0=1$ durch.`, a: R`$x_{n+1}=x_n-\frac{x_n^2-2}{2x_n}=\frac{x_n}2+\frac1{x_n}$. $x_1=1{,}5$, $x_2=\frac{17}{12}\approx1{,}41667$ ($\sqrt2\approx1{,}41421$).` },
-    { q: R`Bestimmen Sie die Tangente an $f(x)=\ln x$ in $x_0=e$.`, a: R`$f(e)=1$, $f'(e)=\frac1e$: $t(x)=1+\frac1e(x-e)=\frac xe$. (Geht durch den Ursprung!)` },
-    { q: R`Ein Rechteck mit Umfang 20 soll maximalen Flächeninhalt haben. Welche Maße?`, a: R`Seiten $x$ und $10-x$, $A(x)=x(10-x)$, $A'(x)=10-2x=0\Rightarrow x=5$. Randwerte $A(0)=A(10)=0$. Also Quadrat $5\times5$, $A=25$.` },
   ],
 });
 
@@ -290,13 +277,6 @@ Andere Formen umformen: $0\cdot\infty$ → $\frac{0}{1/\infty}$; $\infty-\infty$
       },
     },
   ],
-  exercises: [
-    { q: R`Zeigen Sie: $|\sin x-\sin y|\le|x-y|$ für alle $x,y$.`, a: R`MWS: $\sin x-\sin y=\cos(\xi)(x-y)$ für ein $\xi$ zwischen $x$ und $y$. Da $|\cos\xi|\le1$, folgt die Behauptung.` },
-    { q: R`Zeigen Sie: $e^x\ge1+x$ für alle $x\in\mathbb R$.`, a: R`$g(x)=e^x-1-x$, $g'(x)=e^x-1$: $<0$ für $x<0$, $>0$ für $x>0$. Also ist $g$ auf $(-\infty,0]$ fallend und auf $[0,\infty)$ wachsend, globales Minimum $g(0)=0$. ⇒ $g\ge0$.` },
-    { q: R`Berechnen Sie $\lim_{x\to0}\frac{e^x-e^{-x}}{\sin x}$ und $\lim_{x\searrow0}x^x$.`, a: R`Erstes: $\frac00$, l'Hospital: $\frac{e^x+e^{-x}}{\cos x}\to2$. Zweites: $x^x=e^{x\ln x}$, und $x\ln x\to0$ (siehe Widget), also $x^x\to e^0=1$.` },
-    { q: R`Zeigen Sie: $f(x)=x^3+x$ ist streng monoton wachsend.`, a: R`$f'(x)=3x^2+1>0$ für alle $x$ ⇒ nach MWS streng monoton wachsend.` },
-    { q: R`Zeigen Sie mit dem MWS: $\frac{x}{1+x}\le\ln(1+x)\le x$ für $x>0$.`, a: R`MWS für $\ln$ auf $[1,1+x]$: $\ln(1+x)-\ln 1=\frac1\xi\cdot x$ mit $1<\xi<1+x$. Da $\frac1{1+x}<\frac1\xi<1$, folgt $\frac x{1+x}\le\ln(1+x)\le x$.` },
-  ],
 });
 
 /* =========================== 24 Taylor-Approximation =========================== */
@@ -383,12 +363,6 @@ Daraus: $|R_n(x)|\le\dfrac{M}{(n+1)!}|x-x_0|^{n+1}$, wenn $|f^{(n+1)}|\le M$ zwi
         onChange(el, go); go();
       },
     },
-  ],
-  exercises: [
-    { q: R`Bestimmen Sie $T_3$ von $f(x)=e^x\sin x$ in $x_0=0$.`, a: R`Produkt der Entwicklungen: $(1+x+\frac{x^2}2+\dots)(x-\frac{x^3}6+\dots)=x+x^2+\frac{x^3}{2}-\frac{x^3}6+\dots$, also $T_3(x)=x+x^2+\frac{x^3}3$.` },
-    { q: R`Bestimmen Sie $T_2$ von $f(x)=\sqrt x$ in $x_0=4$ und schätzen Sie $\sqrt{4{,}1}$.`, a: R`$f(4)=2$, $f'(4)=\frac14$, $f''(4)=-\frac14\cdot4^{-3/2}=-\frac1{32}$. $T_2(x)=2+\frac{x-4}4-\frac{(x-4)^2}{64}$. $\sqrt{4{,}1}\approx2+0{,}025-0{,}00015625=2{,}02484$.` },
-    { q: R`Bestimmen Sie $T_4$ von $\cos(x^2)$ und $\ln(1+x^2)$ in 0.`, a: R`$\cos(x^2)=1-\frac{x^4}{2}+\dots$, also $T_4=1-\frac{x^4}2$. $\ln(1+x^2)=x^2-\frac{x^4}2+\dots$, also $T_4=x^2-\frac{x^4}2$.` },
-    { q: R`Wie lautet das Lagrange-Restglied von $T_2$ für $\sin$ in 0, und wie genau ist $\sin(0{,}1)\approx0{,}1$?`, a: R`$T_2(x)=x$ (der $x^2$-Koeffizient ist 0). $R_2(x)=\frac{-\cos\xi}{3!}x^3$, also $|R_2(0{,}1)|\le\frac{0{,}001}{6}<1{,}7\cdot10^{-4}$.` },
   ],
 });
 
@@ -481,12 +455,5 @@ Grund: Nahe $x_0$ verhält sich $f(x)-f(x_0)$ wie $\frac{f^{(n)}(x_0)}{n!}(x-x_0
         onChange(el, draw); draw();
       },
     },
-  ],
-  exercises: [
-    { q: R`Berechnen Sie $e$ auf $10^{-3}$ genau mit Taylor.`, a: R`$|R_n(1)|\le\frac{3}{(n+1)!}<10^{-3}\iff(n+1)!>3000$, also $n+1=7$, $n=6$. $T_6(1)=1+1+\frac12+\frac16+\frac1{24}+\frac1{120}+\frac1{720}\approx2{,}71806$.` },
-    { q: R`Berechnen Sie $\lim_{x\to0}\frac{\cos x-1+\frac{x^2}2}{x^4}$.`, a: R`$\cos x=1-\frac{x^2}2+\frac{x^4}{24}-\dots$, also Zähler $=\frac{x^4}{24}+O(x^6)$, Grenzwert $\frac1{24}$.` },
-    { q: R`Hat $f(x)=x\sin x$ in 0 ein lokales Extremum?`, a: R`$f(x)=x^2-\frac{x^4}6+\dots$ ⇒ $f'(0)=0$, $f''(0)=2>0$ ⇒ lokales Minimum.` },
-    { q: R`Untersuchen Sie $f(x)=e^x-1-x-\frac{x^2}2$ in 0 auf Extrema.`, a: R`$f(x)=\frac{x^3}6+\dots$: $f'(0)=f''(0)=0$, $f'''(0)=1\ne0$, ungerade Ordnung ⇒ kein Extremum.` },
-    { q: R`Zeigen Sie: $\sin x\le x$ für $x\ge0$.`, a: R`Taylor mit $n=1$ um 0: $\sin x=x+R_1(x)$, $R_1(x)=\frac{-\sin\xi}{2}x^2$. Für $0\le x\le\pi$ ist $\sin\xi\ge0$, also $R_1\le0$; für $x>\pi>1$ ist ohnehin $\sin x\le1<x$.` },
   ],
 });

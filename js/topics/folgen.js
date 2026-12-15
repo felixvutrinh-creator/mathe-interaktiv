@@ -93,12 +93,6 @@ In Worten: In jedem noch so schmalen $\varepsilon$-Schlauch um $a$ liegen <i>ab 
       },
     },
   ],
-  exercises: [
-    { q: R`Zeigen Sie mit der Definition: $\lim\frac{2n+1}{n+3}=2$.`, a: R`$\left|\frac{2n+1}{n+3}-2\right|=\frac{5}{n+3}<\frac5n$. Sei $\varepsilon>0$, wähle $N>\frac5\varepsilon$. Für $n\ge N$: $|a_n-2|<\frac5n\le\frac5N<\varepsilon$. ∎` },
-    { q: R`Zeigen Sie, dass $a_n=(-1)^n$ divergiert.`, a: R`$a_{2k}=1\to1$, $a_{2k+1}=-1\to-1$. Konvergierte $(a_n)$ gegen $a$, müssten alle Teilfolgen gegen $a$ konvergieren – Widerspruch. (Alternativ ε-Beweis mit $\varepsilon=1$: $|a_n-a|<1$ und $|a_{n+1}-a|<1$ ergäbe $2=|a_n-a_{n+1}|<2$.)` },
-    { q: R`Sei $a_1=1$, $a_{n+1}=\sqrt{2+a_n}$. Zeigen Sie Konvergenz und bestimmen Sie den Grenzwert.`, a: R`Induktiv: $a_n<2$ (da $\sqrt{2+a_n}<\sqrt4$) und $a_{n+1}>a_n$ (da $2+a_n>a_n^2\iff(2-a_n)(1+a_n)>0$). Monoton und beschränkt ⇒ konvergent gegen $a$. Grenzübergang: $a=\sqrt{2+a}\Rightarrow a^2-a-2=0\Rightarrow a=2$ (da $a\ge1$).` },
-    { q: R`Richtig oder falsch: Jede beschränkte Folge konvergiert. Jede monotone Folge konvergiert.`, a: R`Beides falsch: $(-1)^n$ ist beschränkt, aber divergent; $a_n=n$ ist monoton, aber unbeschränkt. Erst <b>beides zusammen</b> garantiert Konvergenz.` },
-  ],
 });
 
 /* =========================== 18 Berechnung von Grenzwerten =========================== */
@@ -171,13 +165,6 @@ topic({
         onChange(el, draw); draw();
       },
     },
-  ],
-  exercises: [
-    { q: R`Berechnen Sie $\lim\frac{3n^3-2n+1}{2n^3+n^2}$ und $\lim\frac{n^2+1}{n^3-1}$.`, a: R`Durch $n^3$ teilen: $\frac{3-2/n^2+1/n^3}{2+1/n}\to\frac32$. Zweiter: Zählergrad < Nennergrad ⇒ $0$.` },
-    { q: R`Berechnen Sie $\lim\left(\sqrt{n^2+n}-n\right)$.`, a: R`Erweitern: $\frac{n^2+n-n^2}{\sqrt{n^2+n}+n}=\frac{n}{n\left(\sqrt{1+1/n}+1\right)}\to\frac12$.` },
-    { q: R`Berechnen Sie $\lim\left(1-\frac3n\right)^{2n}$.`, a: R`$\left(\left(1+\frac{-3}{n}\right)^n\right)^2\to(e^{-3})^2=e^{-6}$.` },
-    { q: R`Berechnen Sie $\lim\sqrt[n]{3^n+5^n}$.`, a: R`Sandwich: $5=\sqrt[n]{5^n}\le\sqrt[n]{3^n+5^n}\le\sqrt[n]{2\cdot5^n}=5\sqrt[n]2\to5$. Also Grenzwert $5$.` },
-    { q: R`Berechnen Sie $\lim\frac{n^2\cos(n!)}{n^3+1}$.`, a: R`$\left|\frac{n^2\cos(n!)}{n^3+1}\right|\le\frac{n^2}{n^3}=\frac1n\to0$. Nullfolge (Sandwich).` },
   ],
 });
 
@@ -288,13 +275,6 @@ Zum <b>Widerlegen</b> genügt also eine Folge $x_n\to x_0$ mit $f(x_n)\not\to f(
         el.addEventListener('input', go); go();
       },
     },
-  ],
-  exercises: [
-    { q: R`Zeigen Sie mit ε-δ, dass $f(x)=3x+2$ in jedem $x_0$ stetig ist.`, a: R`$|f(x)-f(x_0)|=3|x-x_0|$. Zu $\varepsilon>0$ wähle $\delta=\frac\varepsilon3$: aus $|x-x_0|<\delta$ folgt $|f(x)-f(x_0)|<3\delta=\varepsilon$.` },
-    { q: R`Für welches $c$ ist $f(x)=\begin{cases}\frac{x^2-4}{x-2}&x\ne2\\c&x=2\end{cases}$ stetig?`, a: R`Für $x\ne2$: $f(x)=x+2\to4$. Also genau für $c=4$.` },
-    { q: R`Zeigen Sie mit dem Folgenkriterium, dass $\operatorname{sgn}$ in 0 unstetig ist.`, a: R`$x_n=\frac1n\to0$, aber $\operatorname{sgn}(x_n)=1\not\to0=\operatorname{sgn}(0)$.` },
-    { q: R`Ist $f(x)=x\sin\frac1x$ ($f(0)=0$) stetig in 0?`, a: R`Ja: $|f(x)-f(0)|=|x||\sin\frac1x|\le|x|$. Zu $\varepsilon$ wähle $\delta=\varepsilon$.` },
-    { q: R`Bestimmen Sie $a,b$ so, dass $f(x)=\begin{cases}ax+1 & x<1\\ x^2+b & x\ge1\end{cases}$ stetig ist und $f(2)=7$.`, a: R`$f(2)=4+b=7\Rightarrow b=3$. Stetig in 1: $\lim_{x\nearrow1}=a+1$, $f(1)=1+b=4$ ⇒ $a=3$.` },
   ],
 });
 
@@ -410,12 +390,5 @@ topic({
         onChange(el, draw); draw();
       },
     },
-  ],
-  exercises: [
-    { q: R`Zeigen Sie: $x^5+x-1=0$ hat genau eine reelle Lösung.`, a: R`Existenz: $g(x)=x^5+x-1$ stetig, $g(0)=-1<0$, $g(1)=1>0$ ⇒ ZWS. Eindeutigkeit: $g$ ist streng monoton wachsend (Summe streng wachsender Funktionen), also injektiv.` },
-    { q: R`Zeigen Sie: $\cos x=x$ hat eine Lösung in $[0,\frac\pi2]$.`, a: R`$g(x)=\cos x-x$: $g(0)=1>0$, $g(\frac\pi2)=-\frac\pi2<0$, $g$ stetig ⇒ ZWS liefert $\xi$ mit $g(\xi)=0$.` },
-    { q: R`Jedes Polynom ungeraden Grades hat eine reelle Nullstelle. Warum?`, a: R`O.B.d.A. Leitkoeffizient $>0$: $p(x)\to+\infty$ für $x\to\infty$ und $p(x)\to-\infty$ für $x\to-\infty$. Also gibt es $a$ mit $p(a)<0$ und $b$ mit $p(b)>0$; ZWS.` },
-    { q: R`Nimmt $f(x)=\frac{1}{1+x^2}$ auf $\mathbb R$ ein Maximum und ein Minimum an?`, a: R`Maximum $1$ bei $x=0$: ja. Minimum: $\inf f=0$, wird aber nie angenommen. Kein Widerspruch zum Satz, da $\mathbb R$ nicht kompakt ist.` },
-    { q: R`Wie viele Bisektionsschritte braucht man auf $[1,2]$ für eine Genauigkeit von $10^{-6}$?`, a: R`$\frac{1}{2^n}<10^{-6}\iff 2^n>10^6\iff n>6\log_2 10\approx19{,}9$, also $n=20$.` },
   ],
 });

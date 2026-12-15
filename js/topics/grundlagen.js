@@ -248,16 +248,6 @@ Die Reihenfolge verschiedener Quantoren ist <b>nicht</b> vertauschbar: $\forall 
       },
     },
   ],
-  exercises: [
-    { q: R`Negieren Sie: $\forall\varepsilon>0\;\exists\delta>0\;\forall x\in\mathbb R: |x-x_0|<\delta \Rightarrow |f(x)-f(x_0)|<\varepsilon$.`,
-      a: R`$\exists\varepsilon>0\;\forall\delta>0\;\exists x\in\mathbb R: |x-x_0|<\delta \;\land\; |f(x)-f(x_0)|\ge\varepsilon.$ <br>Merke: Die Negation einer Implikation $A\Rightarrow B$ ist $A\land\neg B$.` },
-    { q: R`Zeigen Sie: $A\setminus(B\cup C) = (A\setminus B)\cap(A\setminus C)$.`,
-      a: R`Für beliebiges $x$ gilt: $x\in A\setminus(B\cup C) \Leftrightarrow x\in A \land \neg(x\in B\lor x\in C) \Leftrightarrow x\in A\land x\notin B\land x\notin C$ $\Leftrightarrow (x\in A\land x\notin B)\land(x\in A\land x\notin C) \Leftrightarrow x\in (A\setminus B)\cap(A\setminus C)$. Benutzt wurde De Morgan.` },
-    { q: R`Sind $(p\Rightarrow q)\Rightarrow r$ und $p\Rightarrow(q\Rightarrow r)$ äquivalent?`,
-      a: R`Nein. Gegenbeispiel $p=$ f, $q=$ f, $r=$ f: links $(\text{w})\Rightarrow\text{f} = $ f, rechts $\text{f}\Rightarrow\ldots = $ w. (Probier es im Wahrheitstafel-Generator aus.)` },
-    { q: R`Bestimmen Sie $\mathcal P(\{1,2,3\})$.`,
-      a: R`$\{\emptyset, \{1\},\{2\},\{3\},\{1,2\},\{1,3\},\{2,3\},\{1,2,3\}\}$ – das sind $2^3=8$ Elemente.` },
-  ],
 });
 
 /* =========================== 2 Zahlen =========================== */
@@ -381,22 +371,6 @@ Liegt $\sup M$ in $M$, heißt es <b>Maximum</b>. Analog Infimum/Minimum.</div>
       },
     },
   ],
-  exercises: [
-    { q: R`Lösen Sie $|x-1|+|x+2|\le 5$.`,
-      a: R`Fallunterscheidung an den „Knickstellen“ $x=1$ und $x=-2$:<br>
-      • $x\ge1$: $(x-1)+(x+2)=2x+1\le5 \Rightarrow x\le2$ → $[1,2]$.<br>
-      • $-2\le x<1$: $(1-x)+(x+2)=3\le5$ immer wahr → $[-2,1)$.<br>
-      • $x<-2$: $(1-x)-(x+2)=-2x-1\le 5\Rightarrow x\ge-3$ → $[-3,-2)$.<br>
-      Also $L=[-3,2]$.` },
-    { q: R`Lösen Sie $\dfrac{x+1}{x-2}<2$.`,
-      a: R`$x\ne2$. Fall $x>2$ (Nenner positiv): $x+1<2x-4\Rightarrow x>5$. Fall $x<2$ (Nenner negativ, Zeichen dreht!): $x+1>2x-4\Rightarrow x<5$, mit $x<2$ also $x<2$. $\;L=(-\infty,2)\cup(5,\infty)$.` },
-    { q: R`Bestimmen Sie Supremum, Infimum, Maximum, Minimum von $M=\{1-\frac1n : n\in\mathbb N\}$ und beweisen Sie $\sup M=1$.`,
-      a: R`$1-\frac1n<1$ für alle $n$, also ist $1$ obere Schranke. Sei $\varepsilon>0$. Nach Archimedes gibt es $n$ mit $\frac1n<\varepsilon$, also $1-\frac1n>1-\varepsilon$. Damit ist keine kleinere Zahl obere Schranke, $\sup M=1$. Da $1-\frac1n\ne1$ für alle $n$, gibt es kein Maximum. $\inf M=\min M=0$ (bei $n=1$, die Folge ist wachsend).` },
-    { q: R`Zeigen Sie: $\sqrt2\notin\mathbb Q$.`,
-      a: R`Widerspruch: Angenommen $\sqrt2=\frac pq$ mit $p,q\in\mathbb Z$ teilerfremd. Dann $p^2=2q^2$, also $p^2$ gerade, also $p$ gerade, $p=2r$. Dann $4r^2=2q^2$, $q^2=2r^2$, also auch $q$ gerade – Widerspruch zur Teilerfremdheit.` },
-    { q: R`Zeigen Sie die umgekehrte Dreiecksungleichung $\big||x|-|y|\big|\le|x-y|$.`,
-      a: R`$|x|=|(x-y)+y|\le|x-y|+|y|$, also $|x|-|y|\le|x-y|$. Vertauschen von $x,y$: $|y|-|x|\le|y-x|=|x-y|$. Beides zusammen ergibt die Behauptung.` },
-  ],
 });
 
 /* =========================== 3 Komplexe Zahlen 1 =========================== */
@@ -482,13 +456,6 @@ topic({
         onChange(el, draw); draw();
       },
     },
-  ],
-  exercises: [
-    { q: R`Berechnen Sie $\dfrac{2+3i}{1-i}$ in der Form $a+bi$.`, a: R`$\dfrac{(2+3i)(1+i)}{(1-i)(1+i)} = \dfrac{2+2i+3i+3i^2}{2} = \dfrac{-1+5i}{2} = -\tfrac12+\tfrac52 i$.` },
-    { q: R`Lösen Sie $z^2+2z+5=0$.`, a: R`$D=1-5=-4$, also $z_{1,2}=-1\pm\sqrt{-4}=-1\pm 2i$.` },
-    { q: R`Bestimmen Sie alle $z\in\mathbb C$ mit $z^2=-3+4i$ (ohne Polarform).`, a: R`Ansatz $z=a+bi$: $a^2-b^2=-3$ und $2ab=4$. Außerdem $|z|^2=|{-3+4i}|=5$, also $a^2+b^2=5$. Addieren: $2a^2=2$, $a=\pm1$, dann $b=2/a$. Lösungen: $z=\pm(1+2i)$.` },
-    { q: R`Skizzieren Sie $M=\{z\in\mathbb C: |z-i|\le 2\}$ und $N=\{z: |z-1|=|z+1|\}$.`, a: R`$M$ ist die abgeschlossene Kreisscheibe um $i$ mit Radius 2. $N$: Punkte mit gleichem Abstand zu $1$ und $-1$, also die Mittelsenkrechte = imaginäre Achse $\{z: \operatorname{Re}z=0\}$. (Rechnerisch: $(x-1)^2+y^2=(x+1)^2+y^2\Leftrightarrow x=0$.)` },
-    { q: R`Zeigen Sie $|zw|=|z||w|$.`, a: R`$|zw|^2 = zw\,\overline{zw} = z\overline z\,w\overline w = |z|^2|w|^2$, Wurzel ziehen (Beträge sind $\ge0$).` },
   ],
 });
 
@@ -604,16 +571,6 @@ dann gilt $A(n)$ für alle $n\ge n_0$. (Dominoeffekt: Der erste fällt, und jede
         onChange(el, draw); draw();
       },
     },
-  ],
-  exercises: [
-    { q: R`Zeigen Sie $\sum_{k=1}^n \frac{1}{k(k+1)}=\frac{n}{n+1}$ für alle $n\in\mathbb N$.`,
-      a: R`IA: $\frac12=\frac12$ ✓. IS: $\sum_{k=1}^{n+1}\frac1{k(k+1)}\overset{\text{IV}}=\frac n{n+1}+\frac1{(n+1)(n+2)}=\frac{n(n+2)+1}{(n+1)(n+2)}=\frac{(n+1)^2}{(n+1)(n+2)}=\frac{n+1}{n+2}$ ✓. <br><span class="muted">Alternativ ohne Induktion: Teleskopsumme mit $\frac1{k(k+1)}=\frac1k-\frac1{k+1}$.</span>` },
-    { q: R`Zeigen Sie: $3\mid 4^n-1$ für alle $n\in\mathbb N_0$.`,
-      a: R`IA: $4^0-1=0$ ✓. IS: $4^{n+1}-1 = 4\cdot4^n-1 = 4(4^n-1)+3$. Nach IV ist $4^n-1$ durch 3 teilbar, und $3$ auch, also die Summe. ✓` },
-    { q: R`Zeigen Sie $\sum_{k=1}^n k^3 = \left(\frac{n(n+1)}2\right)^2$.`,
-      a: R`IA: $1=1$ ✓. IS: $\frac{n^2(n+1)^2}{4}+(n+1)^3 = \frac{(n+1)^2(n^2+4n+4)}4 = \frac{(n+1)^2(n+2)^2}{4}$ ✓` },
-    { q: R`„Alle Pferde haben dieselbe Farbe“: IS: Aus $n+1$ Pferden nehme die ersten $n$ (gleiche Farbe nach IV) und die letzten $n$ (ebenso); die Mengen überlappen, also alle gleich. Wo ist der Fehler?`,
-      a: R`Beim Schritt $n=1\to n=2$ überlappen „die ersten 1“ und „die letzten 1“ Pferde <b>nicht</b>. Der IS gilt also nicht für alle $n\ge1$ – die Kette bricht beim ersten Domino.` },
   ],
 });
 
@@ -740,17 +697,5 @@ topic({
         onChange(el, draw); draw();
       },
     },
-  ],
-  exercises: [
-    { q: R`Ist $f:\mathbb R^2\to\mathbb R^2$, $(x,y)\mapsto(x+y,\,x-y)$ bijektiv? Bestimmen Sie ggf. $f^{-1}$.`,
-      a: R`Löse $x+y=u$, $x-y=v$: $x=\frac{u+v}2$, $y=\frac{u-v}2$. Für jedes $(u,v)$ gibt es also genau ein Urbild ⇒ bijektiv, $f^{-1}(u,v)=\left(\frac{u+v}2,\frac{u-v}2\right)$.` },
-    { q: R`Sei $f:\mathbb R\to\mathbb R$, $f(x)=x^2$. Bestimmen Sie $f([-1,2])$ und $f^{-1}([1,4])$.`,
-      a: R`$f([-1,2])=[0,4]$ (Achtung: nicht $[1,4]$ – das Minimum $0$ wird bei $x=0$ angenommen). $f^{-1}([1,4])=\{x: 1\le x^2\le4\}=[-2,-1]\cup[1,2]$.` },
-    { q: R`Zeigen Sie: Sind $f:X\to Y$ und $g:Y\to Z$ injektiv, so auch $g\circ f$.`,
-      a: R`Sei $g(f(x_1))=g(f(x_2))$. Da $g$ injektiv: $f(x_1)=f(x_2)$. Da $f$ injektiv: $x_1=x_2$. ✓` },
-    { q: R`Zeigen Sie: Ist $g\circ f$ surjektiv, so ist $g$ surjektiv.`,
-      a: R`Sei $z\in Z$. Da $g\circ f$ surjektiv, gibt es $x$ mit $g(f(x))=z$. Dann ist $y:=f(x)\in Y$ ein Urbild von $z$ unter $g$. ✓` },
-    { q: R`Ist $f:\mathbb Z\to\mathbb Z$, $f(n)=2n+1$ injektiv? surjektiv?`,
-      a: R`Injektiv: $2n_1+1=2n_2+1\Rightarrow n_1=n_2$. Nicht surjektiv: $f(n)$ ist immer ungerade, z.B. $2$ hat kein Urbild.` },
   ],
 });

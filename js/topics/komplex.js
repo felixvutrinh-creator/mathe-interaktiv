@@ -142,13 +142,6 @@ Folgerungen: $\sin 2x=2\sin x\cos x$, &nbsp; $\cos2x=\cos^2x-\sin^2x$, &nbsp; $\
       },
     },
   ],
-  exercises: [
-    { q: R`Vereinfachen Sie $\ln(e^{2x})-2\ln\sqrt{e^x}$ und $e^{3\ln 2}$.`, a: R`$2x-2\cdot\frac x2 = x$. &nbsp; $e^{3\ln2}=(e^{\ln 2})^3=8$.` },
-    { q: R`Lösen Sie $e^{2x}-3e^x+2=0$.`, a: R`Substitution $u=e^x>0$: $u^2-3u+2=(u-1)(u-2)=0$, also $u=1$ oder $u=2$, d.h. $x=0$ oder $x=\ln2$.` },
-    { q: R`Zeigen Sie $\cos(2x)=1-2\sin^2x$.`, a: R`Additionstheorem: $\cos(2x)=\cos^2x-\sin^2x = (1-\sin^2x)-\sin^2x = 1-2\sin^2x$.` },
-    { q: R`Ist $f(x)=x^3-x$ gerade, ungerade oder keins von beiden? Und $g(x)=x\sin x$?`, a: R`$f(-x)=-x^3+x=-f(x)$: ungerade. $g(-x)=(-x)\sin(-x)=x\sin x=g(x)$: gerade (Produkt zweier ungerader Funktionen).` },
-    { q: R`Bestimmen Sie $\sin\frac{7\pi}6$ und $\cos\frac{3\pi}4$.`, a: R`$\sin\frac{7\pi}6=\sin(\pi+\frac\pi6)=-\sin\frac\pi6=-\frac12$. $\;\cos\frac{3\pi}4=\cos(\pi-\frac\pi4)=-\cos\frac\pi4=-\frac{\sqrt2}2$.` },
-  ],
 });
 
 /* =========================== 7 Komplexe Zahlen 2 =========================== */
@@ -237,13 +230,6 @@ Sie bilden die Ecken eines regelmäßigen $n$-Ecks auf dem Kreis mit Radius $\sq
         plot.onDragFn = draw; onChange(el, draw); draw();
       },
     },
-  ],
-  exercises: [
-    { q: R`Schreiben Sie $z=-1+i\sqrt3$ in Polarform.`, a: R`$r=\sqrt{1+3}=2$. $z$ liegt im 2. Quadranten, $\arctan\frac{\sqrt3}{-1}=-\frac\pi3$, also $\varphi=-\frac\pi3+\pi=\frac{2\pi}3$. $\;z=2e^{i\frac{2\pi}3}$.` },
-    { q: R`Berechnen Sie $(1+i)^{10}$.`, a: R`$1+i=\sqrt2\,e^{i\pi/4}$, also $(1+i)^{10}=(\sqrt2)^{10}e^{i\,10\pi/4}=32\,e^{i\,5\pi/2}=32\,e^{i\pi/2}=32i$.` },
-    { q: R`Bestimmen Sie alle Lösungen von $z^3=-8$.`, a: R`$-8=8e^{i\pi}$. $z_k=2e^{i\frac{\pi+2\pi k}3}$, $k=0,1,2$: $\;z_0=2e^{i\pi/3}=1+i\sqrt3$, $z_1=2e^{i\pi}=-2$, $z_2=2e^{i5\pi/3}=1-i\sqrt3$.` },
-    { q: R`Leiten Sie mit der Euler-Formel $\cos(2\varphi)$ und $\sin(2\varphi)$ her.`, a: R`$\cos2\varphi+i\sin2\varphi=e^{2i\varphi}=(\cos\varphi+i\sin\varphi)^2=\cos^2\varphi-\sin^2\varphi+2i\sin\varphi\cos\varphi$. Real- und Imaginärteil vergleichen: $\cos2\varphi=\cos^2\varphi-\sin^2\varphi$, $\sin2\varphi=2\sin\varphi\cos\varphi$.` },
-    { q: R`Skizzieren Sie $\{z\in\mathbb C: |z|\le2,\ \frac\pi4\le\arg z\le\frac\pi2\}$.`, a: R`Ein „Tortenstück“ des Kreises mit Radius 2 zwischen der Winkelhalbierenden des 1. Quadranten und der positiven imaginären Achse.` },
   ],
 });
 
@@ -347,12 +333,6 @@ Für <b>reelle</b> Koeffizienten: Mit $z$ ist auch $\overline z$ Nullstelle ⇒ 
         $('.out', el).insertAdjacentHTML('afterend', '<p class="hint">Zeile 2 = (Zahl darunter aus der Vorspalte) · x₀; Zeile 3 = Summe. Die letzte Zahl ist p(x₀), die anderen sind die Koeffizienten des Quotienten.</p>');
       },
     },
-  ],
-  exercises: [
-    { q: R`Faktorisieren Sie $p(x)=x^3-2x^2-5x+6$ vollständig.`, a: R`Teiler von 6 testen: $p(1)=0$. Horner: $p(x)=(x-1)(x^2-x-6)=(x-1)(x-3)(x+2)$.` },
-    { q: R`Dividieren Sie $(x^4-1):(x^2+1)$ und $(x^3+2x+1):(x-1)$.`, a: R`$x^4-1=(x^2-1)(x^2+1)$, Rest 0. &nbsp; $x^3+2x+1=(x^2+x+3)(x-1)+4$.` },
-    { q: R`$p$ sei ein reelles Polynom vom Grad 4 mit Nullstellen $2i$ und $1+i$. Bestimmen Sie $p$ (Leitkoeffizient 1).`, a: R`Mit reellen Koeffizienten sind auch $-2i$ und $1-i$ Nullstellen. $p(x)=(x^2+4)\big((x-1)^2+1\big)=(x^2+4)(x^2-2x+2)=x^4-2x^3+6x^2-8x+8$.` },
-    { q: R`Bestimmen Sie $a,b$ so, dass $x^2-1$ das Polynom $x^4+ax^3+bx+2$ teilt.`, a: R`Nullstellen $\pm1$ müssen Nullstellen sein: $p(1)=1+a+b+2=0$, $p(-1)=1-a-b+2=0$. Addieren: $6=0$ – Widerspruch! Es gibt <b>keine</b> solchen $a,b$. (Prüfen lohnt sich immer.)` },
   ],
 });
 
@@ -476,11 +456,5 @@ topic({
         $('[data-go]', el).addEventListener('click', go); el.addEventListener('change', go); go();
       },
     },
-  ],
-  exercises: [
-    { q: R`Untersuchen Sie $r(x)=\dfrac{x^2-4}{x^2-x-2}$ auf Definitionslücken und Asymptoten.`, a: R`$r(x)=\frac{(x-2)(x+2)}{(x-2)(x+1)}$. Bei $x=2$ hebbare Lücke, Fortsetzung $r(2)=\frac{4}{3}$. Bei $x=-1$ Polstelle 1. Ordnung (mit VZW). Grade gleich ⇒ Asymptote $y=1$.` },
-    { q: R`Bestimmen Sie die PBZ von $\dfrac{3x+1}{(x-1)(x+1)^2}$.`, a: R`Ansatz $\frac A{x-1}+\frac{B}{x+1}+\frac C{(x+1)^2}$. $3x+1=A(x+1)^2+B(x-1)(x+1)+C(x-1)$. $x=1$: $4=4A\Rightarrow A=1$. $x=-1$: $-2=-2C\Rightarrow C=1$. Koeffizient von $x^2$: $0=A+B\Rightarrow B=-1$. Ergebnis: $\frac1{x-1}-\frac1{x+1}+\frac1{(x+1)^2}$.` },
-    { q: R`Bestimmen Sie die Asymptote von $r(x)=\dfrac{x^3+1}{x^2-1}$ für $x\to\pm\infty$.`, a: R`Polynomdivision: $x^3+1=x(x^2-1)+(x+1)$, also $r(x)=x+\frac{x+1}{x^2-1}=x+\frac1{x-1}$ (für $x\ne-1$). Schiefe Asymptote $y=x$. Außerdem hebbare Lücke bei $x=-1$, Pol bei $x=1$.` },
-    { q: R`Zerlegen Sie $\dfrac{1}{x^2+x}$ und nutzen Sie das, um $\sum_{k=1}^n\frac1{k^2+k}$ zu berechnen.`, a: R`$\frac1{x(x+1)}=\frac1x-\frac1{x+1}$. Teleskopsumme: $\sum_{k=1}^n\left(\frac1k-\frac1{k+1}\right)=1-\frac1{n+1}$.` },
   ],
 });
